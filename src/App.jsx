@@ -11,6 +11,8 @@ import FoodDisplay from './Components/FoodDisplay/FoodDisplay'
 // import FoodDisplay from './Components/FoodDisplay/FoodDisplay'
 // import FoodItem from './Components/FoodItem/FoodItem'
 // import FoodDisplay from './Components/FoodDisplay/FoodDisplay'
+import About from './About/About'
+import Privacy from './Privacy/Privacy'
 
 const App = () => {
   const[showLogin,setShowLogin] = useState(false);
@@ -27,7 +29,10 @@ const App = () => {
         <Route path='/' element={<Home/>}/>
          <Route path='/cart' element={<Cart/>}/>
           <Route path='/order' element={<PlaceOrder/>}/>
-                <Route path="/FoodDisplay" element={<FoodDisplay/>} />  {/* ✅ route */}
+                <Route path="/FoodDisplay" element={<FoodDisplay/>} />
+               <Route path="/about" element={<About />} />
+                 <Route path="/privacy" element={<Privacy />} />
+               
       </Routes>
      
       

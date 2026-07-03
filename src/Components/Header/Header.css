@@ -42,7 +42,7 @@
 .header-contents h2{
     font-weight: 500;
     position: relative;
-    bottom: 150px;
+    bottom: 100px;
     color: white;
     font-size: max(4.5vw,22px);
    
@@ -52,8 +52,9 @@
     font-size: 1vw;
     font-weight: 600;
      position: relative;
-    bottom: 150px;
+    bottom: 70px;
     line-height: 25px;
+    margin-left:60px ;
 
 }
 .header-contents button{

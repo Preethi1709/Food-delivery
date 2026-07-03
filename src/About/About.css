@@ -1,0 +1,56 @@
+.about {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fafafa;
+  padding: 80px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Heading container */
+.head-container {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.head-container h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #111;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+/* Underline */
+.head-container h1::after {
+  content: "";
+  width: 90px;
+  height: 3px;
+  background-color: #c89b3c;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+/* Paragraph container */
+.para-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.para-container p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #444;
+  text-align: justify;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .head-container h1 {
+    font-size: 2.2rem;
+  }
+
+  .para-container p {
+    font-size: 1rem;
+  }
+}
